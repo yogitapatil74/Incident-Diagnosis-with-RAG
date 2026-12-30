@@ -3,6 +3,8 @@
 [![CI](https://github.com/yogitapatil74/Incident-Diagnosis-with-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/yogitapatil74/Incident-Diagnosis-with-RAG/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> This project extends [rag-aiops-incident-diagnosis](https://github.com/Abmun/rag-aiops-incident-diagnosis), originally created by Abhimanyu Garg. My contributions include defect fixes and 29 regression tests.
+
 ---
 
 ## Overview
